@@ -1,0 +1,110 @@
+/* ── Fullscreen Menu — License Admin Page ─────────────────────────────── */
+
+.fem-license-wrap {
+	max-width: 580px;
+	padding-top: 12px;
+}
+
+.fem-license-header {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 24px;
+}
+
+.fem-license-header h1 {
+	margin: 0;
+	font-size: 22px;
+}
+
+.fem-license-card {
+	background: #fff;
+	border: 1px solid #e2e4e7;
+	border-radius: 8px;
+	padding: 28px 32px 24px;
+	box-shadow: 0 1px 4px rgba(0, 0, 0, .06);
+}
+
+/* Status badge */
+.fem-license-status {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 5px 14px;
+	border-radius: 20px;
+	font-weight: 600;
+	font-size: 13px;
+	margin-bottom: 22px;
+}
+
+.fem-status-dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	flex-shrink: 0;
+}
+
+.fem-status--active  { background: #edf7ed; color: #2e7d32; }
+.fem-status--active  .fem-status-dot { background: #2e7d32; }
+
+.fem-status--inactive { background: #fff3e0; color: #b45309; }
+.fem-status--inactive .fem-status-dot { background: #f59e0b; }
+
+/* Form */
+.fem-license-card label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 8px;
+	color: #1d2327;
+}
+
+.fem-license-card input.regular-text {
+	width: 100%;
+	max-width: 100%;
+	box-sizing: border-box;
+	font-family: monospace;
+	font-size: 14px;
+	letter-spacing: .04em;
+}
+
+.fem-license-card .submit {
+	padding-left: 0;
+}
+
+/* Info block */
+.fem-license-info {
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #f0f0f0;
+	font-size: 13px;
+	color: #666;
+}
+
+.fem-license-info p {
+	margin: 4px 0;
+}
+
+/* WP_DEBUG developer helper */
+.fem-debug {
+	margin-top: 20px;
+	padding: 12px 14px;
+	background: #f6f7f7;
+	border-radius: 4px;
+	border: 1px dashed #c3c4c7;
+	font-size: 12px;
+}
+
+.fem-debug summary {
+	cursor: pointer;
+	color: #666;
+	user-select: none;
+}
+
+.fem-debug code {
+	display: block;
+	margin-top: 10px;
+	font-size: 15px;
+	letter-spacing: .06em;
+	color: #1d2327;
+	word-break: break-all;
+}
