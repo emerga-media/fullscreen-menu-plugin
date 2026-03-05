@@ -10,10 +10,10 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 class FEM_Menu_Widget extends Widget_Base {
 
 	public function get_name()       { return 'fullscreen_menu'; }
-	public function get_title()      { return esc_html__( 'Fullscreen Menu', 'fullscreen-menu' ); }
+	public function get_title()      { return esc_html__( 'Fullscreen Menu Emerga', 'fullscreen-menu' ); }
 	public function get_icon()       { return 'fem-widget-icon'; }
 	public function get_categories() { return array( 'general' ); }
-	public function get_keywords()   { return array( 'menu', 'fullscreen', 'navigation', 'hamburger', 'overlay' ); }
+	public function get_keywords()   { return array( 'menu', 'fullscreen', 'navigation', 'hamburger', 'overlay', 'emerga media' ); }
 
 	protected function register_controls() {
 
