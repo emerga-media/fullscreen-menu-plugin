@@ -7,13 +7,13 @@ if ( ! defined( 'ABSPATH' ) ) exit;
  * Set GITHUB_REPO to your repository slug (e.g. 'emerga-media/fullscreen-menu-plugin')
  * once the repository is live. Updates will then appear in the WP Plugins screen automatically.
  *
- * Releases must be tagged as 'v4.0.0' (with 'v' prefix) on GitHub.
+ * Releases must be tagged as 'v1.0.0' (with 'v' prefix) on GitHub.
  * The release ZIP must be a valid WordPress plugin package.
  */
 class FEM_Updater {
 
 	/** @var string GitHub repository slug. Leave empty until repo is set up. */
-	private const GITHUB_REPO = ''; // e.g. 'emerga-media/fullscreen-menu-plugin'
+	private const GITHUB_REPO = 'emerga-media/fullscreen-menu-plugin'; // e.g. 'emerga-media/fullscreen-menu-plugin'
 
 	/** Transient key for caching the release data. */
 	private const CACHE_KEY = 'fem_github_release';
@@ -120,7 +120,7 @@ class FEM_Updater {
 			'name'          => 'Fullscreen Elementor Menu',
 			'slug'          => 'fullscreen-menu-plugin',
 			'version'       => $release->version,
-			'author'        => '<a href="https://emergamedia.com">Emerga Media</a>',
+			'author'        => '<a href="https://emerga.de">Emerga Media</a>',
 			'last_updated'  => $release->published,
 			'sections'      => array(
 				'changelog' => nl2br( esc_html( $release->changelog ) ),

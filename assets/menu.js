@@ -143,8 +143,8 @@ function femOpenWaves(wrap) {
 	// Wave starts fully below the viewport
 	gsap.set(wave, { yPercent: 110 });
 
-	// Overlay is visible but covered by the wave; items start hidden
-	gsap.set(overlay, { opacity: 1, pointerEvents: 'none' });
+	// Overlay hidden until the wave covers the viewport — prevents a background flash
+	gsap.set(overlay, { opacity: 0, pointerEvents: 'none' });
 	gsap.set(items,   { opacity: 0, y: 20 });
 
 	wrap.classList.add('active');
@@ -161,10 +161,16 @@ function femOpenWaves(wrap) {
 		}
 	});
 
-	// Wave sweeps from bottom to top and exits above the viewport
-	tl.to(wave, { yPercent: -110, duration: 1.1, ease: 'power2.inOut' });
+	// Phase 1: Wave rises from the bottom and fully covers the viewport
+	tl.to(wave, { yPercent: 0, duration: 0.55, ease: 'power2.in' });
 
-	// Item entrance starts when wave is roughly halfway through (covering screen)
+	// Screen is now fully covered — safely reveal the overlay underneath the wave
+	tl.set(overlay, { opacity: 1 });
+
+	// Phase 2: Wave sweeps above the viewport, revealing the menu
+	tl.to(wave, { yPercent: -110, duration: 0.55, ease: 'power2.out' });
+
+	// Item entrance starts as the wave begins to reveal the menu content
 	if (mode === 'letters') {
 		femSplitLetters(items);
 		tl.fromTo(
